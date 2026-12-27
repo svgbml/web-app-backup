@@ -67,6 +67,7 @@ test('values that JSON does not have survive', async () => {
 
 test('apps are recognised, unknown ones are kept under their own name', () => {
   assert.equal(ownerOf('labkit-gels', 'db').id, 'labkit');
+  assert.equal(ownerOf('leeromgeving-plaatjes', 'db').id, 'leeromgeving');
   assert.equal(ownerOf('lkFig', 'ls').id, 'labkit');
   assert.equal(ownerOf('lang', 'ls').id, 'other:lang');
   assert.equal(ownerOf('web-app-backup:last', 'ls'), null);

@@ -5,7 +5,7 @@
 // under the first part of its name.
 const APPS = [
   { id: 'labkit', name: 'Labkit BML', ls: /^(labkit:|lk[A-Z]|sg-read2?$|pipettes$|afreq$)/, db: /^labkit-/ },
-  { id: 'leeromgeving', name: 'Leeromgeving BML', ls: /^leeromgeving:/, db: /^leeromgeving$/ },
+  { id: 'leeromgeving', name: 'Leeromgeving BML', ls: /^leeromgeving:/, db: /^leeromgeving(-|$)/ },
   { id: 'stativiewer', name: 'StatiViewer', ls: /^stativiewer/, db: /^keyval-store$/ },
   { id: 'stagetracker', name: 'Stagetracker', ls: /^stagetracker\./ },
   { id: 'ovtool', name: 'OV-tool', ls: /^ovtool\./ },

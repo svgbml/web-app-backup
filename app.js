@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = '1.0.1'; // same as version.json
+const VERSION = '1.0.2'; // same as version.json
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const recall = (k) => { try { return localStorage.getItem(`${OWN}:${k}`); } catch { return null; } };

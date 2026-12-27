@@ -41,6 +41,7 @@ const seed = async ({ KEY, CODE }) => {
   await put('labkit-fig', 'items', 'id', [[0, { id: 'f1', png: new Blob([new Uint8Array(200000).fill(7)], { type: 'image/png' }), w: 3 }]]);
   await put('keyval-store', 'keyval', null, [['stativiewer', { projects: [{ id: 's1' }] }], ['stativiewer-versions:s1', [{ at: 1, label: 'v', data: new Uint8Array([1, 2, 255]) }]]]);
   await put('tracker', 'kv', null, [['vers', { token: CODE }], ['last', { data: 1 }], ['verberg', true]]);
+  await put('leeromgeving-plaatjes', 'plaatjes', 'id', [[0, { id: 'p1', beeld: 'data:image/png;base64,AAAA' }]]);
   await put('later', 'things', 'id', [[0, { id: 1, date: new Date(1000), n: NaN }]]);
 };
 // All storage as text, so two browsers can be compared.
