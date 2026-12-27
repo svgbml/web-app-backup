@@ -33,7 +33,7 @@ Een browser bewaart gegevens [per origin](https://developer.mozilla.org/en-US/do
 - Een back-up geldt voor één browser op één apparaat.
 - Niet meegenomen: Labkit als Windows-programma, OV-tool als Android-app en tools die je als los bestand opent.
 - De Investment tracker bewaart metingen op je eigen Worker. Hier gaat het alleen om de instellingen.
-- Getest in Chromium met Labkit, Leeromgeving, Stagetracker, OV-tool en de Investment tracker, en met nagemaakte gegevens in de vorm van StatiViewer. Niet getest in Firefox, Safari of op een telefoon.
+- Getest in Chromium met Labkit, Leeromgeving, StatiViewer, Stagetracker, OV-tool en de Investment tracker. Niet getest in Firefox, Safari of op een telefoon.
 
 ## Op je eigen website zetten
 
