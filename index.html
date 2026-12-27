@@ -101,12 +101,12 @@ dialog form { margin-top:1rem; display:grid; gap:1rem }
     <form id="saveForm" hidden>
       <fieldset>
         <legend data-t="how"></legend>
-        <label class="choice"><input type="radio" name="mode" value="pw" checked><span><b data-t="withPw"></b><span data-t="withPwText"></span></span></label>
-        <div id="pwRow">
+        <label class="choice"><input type="radio" name="mode" value="open" checked><span><b data-t="noPw"></b><span data-t="noPwText"></span></span></label>
+        <label class="choice"><input type="radio" name="mode" value="pw"><span><b data-t="withPw"></b><span data-t="withPwText"></span></span></label>
+        <div id="pwRow" hidden>
           <label class="field"><span data-t="pw"></span><input type="password" id="pw" autocomplete="new-password"></label>
           <label class="field"><span data-t="pw2"></span><input type="password" id="pw2" autocomplete="new-password"></label>
         </div>
-        <label class="choice"><input type="radio" name="mode" value="open"><span><b data-t="noPw"></b><span data-t="noPwText"></span></span></label>
       </fieldset>
       <p style="margin-top:1.1rem"><button class="act" id="save" data-t="save"></button></p>
     </form>

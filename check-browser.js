@@ -47,7 +47,7 @@ const seed = async ({ KEY, CODE }) => {
 const dump = async () => { const s = await snapshot(); return JSON.stringify({ ls: Object.entries(s.ls).sort(), dbs: (await Promise.all(s.dbs.map(async (d) => ({ ...d, stores: await encode(d.stores) })))).sort((a, b) => a.name.localeCompare(b.name)) }); };
 
 async function save(page, password) {
-  if (password) { await page.fill('#pw', password); await page.fill('#pw2', password); } else await page.check('input[value=open]');
+  if (password) { await page.check('input[value=pw]'); await page.fill('#pw', password); await page.fill('#pw2', password); } else await page.check('input[value=open]');
   const [d] = await Promise.all([page.waitForEvent('download'), page.click('#save')]);
   const f = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'backup-')), d.suggestedFilename());
   await d.saveAs(f); await page.waitForSelector('#message .good');
@@ -68,6 +68,7 @@ const ready = (page) => page.waitForFunction(() => !document.querySelector('#int
     await a.goto(`${HOST}/empty`); await a.evaluate(seed, { KEY, CODE });
     await a.goto(PAGE); await a.waitForSelector('#nowRows tr');
     assert.equal(await a.locator('#nowRows tr').count(), 7);
+    assert.ok(await a.isChecked('input[value=open]') && await a.locator('#pwRow').isHidden()); // no password is the standard choice
     const full = await save(a, PW);
     assert.ok(!fs.readFileSync(full, 'utf8').includes('Tilburg'));
     const plain = await save(a, '');

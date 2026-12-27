@@ -12,7 +12,7 @@ Een browser bewaart gegevens [per origin](https://developer.mozilla.org/en-US/do
 
 ## Gebruiken
 
-1. Open de pagina en kies *Met wachtwoord* of *Zonder wachtwoord*.
+1. Open de pagina. Standaard maak je een back-up zonder wachtwoord; je sleutels en toegangscodes blijven er dan uit. Wil je die ook bewaren, kies dan *Met wachtwoord*.
 2. Klik op *Back-up maken* en bewaar het bestand buiten je browser.
 3. Terugzetten: klik op *Open een back-up*, sluit de andere tabbladen van je apps, vink aan wat je terug wilt en klik op *Terugzetten*. Zolang de pagina open blijft, kun je het ongedaan maken.
 
