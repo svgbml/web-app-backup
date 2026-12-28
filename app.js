@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = '1.0.2'; // same as version.json
+const VERSION = '1.1.0'; // same as version.json
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const recall = (k) => { try { return localStorage.getItem(`${OWN}:${k}`); } catch { return null; } };
@@ -41,6 +41,7 @@ function draw() {
   document.title = t('app');
   for (const e of document.querySelectorAll('[data-t]')) e.textContent = t(e.dataset.t);
   $('lang').textContent = t('other');
+  feedback($('feedback'), { id: 'web-app-backup', version: VERSION, lang });
   const last = recall('last');
   $('last').textContent = last ? t('last', { d: date(last) }) : t('never');
   $('update').hidden = !newer || !!undo; // an update reloads the page, and then undo is gone
